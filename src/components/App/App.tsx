@@ -14,7 +14,7 @@ function App() {
   const [movies, setMovies] = useState<Movie[]>([]);
   const [isError, setIsError] = useState<boolean>(false);
   const [isLoading, setIsLoading] = useState<boolean>(false);
-  const [selectedMovie, setSelectedMovie] = useState<Movie | null>();
+  const [selectedMovie, setSelectedMovie] = useState<Movie | null>(null);
 
   const handleSelectMovie = (movie: Movie) => {
     setSelectedMovie(movie);
